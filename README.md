@@ -11,10 +11,6 @@ under a hard **1 CPU core / 60 minute** inference budget.
 <sub>*Measured on an Apple M4, single thread, ONNX Runtime 1.23. Full 39.4M-row test set ≈ 18 min on that machine.
 The model trained for just one epoch (~20 minutes on the laptop GPU) before I stopped it.</sub>
 
-> **Status:** I built this right after the competition (Sep 11 – Nov 15, 2026) closed to submissions,
-> as a practice run for future Wunder Fund challenges. Every score here comes from the
-> organisers' own metric code run on their labelled validation set. None of them is a leaderboard result.
-
 ---
 
 ## 1. The problem, in plain English
