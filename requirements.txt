@@ -1,0 +1,7 @@
+# Inference (pinned to the competition scorer's versions)
+numpy==2.2.6
+onnxruntime==1.23.2
+pyarrow==19.0.1
+# Training / export only
+torch>=2.4
+onnx>=1.16

@@ -1,0 +1,13 @@
+# Competition kit and data (~35 GB, not ours to redistribute) — fetch with scripts/get_data.sh
+wnn_connectome_starterpack/
+*.parquet
+
+# Environment / caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Training artefacts (checkpoints are reproducible; logs are kept)
+runs/**/*.pt
+submission.zip

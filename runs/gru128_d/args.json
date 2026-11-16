@@ -1,0 +1,18 @@
+{
+ "name": "gru128_d",
+ "hidden": 128,
+ "layers": 2,
+ "head": 64,
+ "no_delta": false,
+ "epochs": 4.0,
+ "batch": 256,
+ "chunk": 1000,
+ "lr": 0.002,
+ "wd": 0.0001,
+ "n_train": null,
+ "use_valid": false,
+ "eval_seq": 400,
+ "evals_per_epoch": 2,
+ "workers": 3,
+ "seed": 0
+}

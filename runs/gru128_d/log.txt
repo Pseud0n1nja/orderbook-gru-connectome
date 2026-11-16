@@ -1,0 +1,7 @@
+params=243394 batches/epoch=41 total_steps=3280
+ep 0 batch 10/41 step 200 train_wp 0.3354 lr 1.98e-03 284s
+ep 0 batch 20/41 step 400 train_wp 0.4035 lr 1.93e-03 509s
+EVAL ep 0 step 400 valid[400] {'t0': 0.6560901882794211, 't1': 0.6779334663052399, 'wp': 0.6670118272923304} 605s
+ep 0 batch 30/41 step 600 train_wp 0.4167 lr 1.84e-03 915s
+ep 0 batch 40/41 step 800 train_wp 0.4313 lr 1.72e-03 1195s
+EVAL ep 0 step 800 valid[400] {'t0': 0.6750871565014308, 't1': 0.6728242653307487, 'wp': 0.6739557109160897} 1266s
